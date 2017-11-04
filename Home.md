@@ -12,3 +12,16 @@ default@wechsel
 
 **Persönliche Accounts können und sollen angelegt werden über den default Login! ;)**
 
+**Test Fahrer Accounts:**
+
+Nutzer:  Fahrer1
+
+PW:      Fahrer1@shuttle
+
+Nutzer:  Fahrer2
+
+PW:      Fahrer2@shuttle
+
+Nutzer:  Fahrer3
+
+PW:      Fahrer3@shuttle
